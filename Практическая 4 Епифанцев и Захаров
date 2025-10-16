@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int userNumber;
+    int programMultiplier = 1;
+    int userAnswer;
+    
+    // Ввод числа от пользователя
+    cout << "[1] Введите число: ";
+    cin >> userNumber;
+    
+    // Цикл генерации примеров от 1 до 9
+    while (programMultiplier <= 9) {
+        // Генерация примера
+        cout << "[1] Решите пример: " << userNumber << " x " << programMultiplier << endl;
+        cout << "[1] Ответ: ";
+        cin >> userAnswer;
+        
+        // Проверка ответа
+        int correctAnswer = userNumber * programMultiplier;
+        
+        if (userAnswer == correctAnswer) {
+            cout << "[1] Пример решен правильно!" << endl;
+            programMultiplier++; // Увеличиваем множитель для следующего примера
+        } else {
+            cout << "[1] Ошибка, пример решен неверно!" << endl;
+            return 0; // Завершаем программу при ошибке
+        }
+    }
+    
+    // Все примеры решены успешно
+    cout << "[1] Примеры решены, поздравляем!" << endl;
+    
+    return 0;
+}
